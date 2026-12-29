@@ -1,0 +1,17 @@
+[
+  { "type": "vanity-station", "x": -2.33, "z": -0.69, "angle": 90, "flip": true },
+  { "type": "vanity-station", "x": -2.33, "z": 0.67, "angle": 90 },
+  { "type": "styling-chair", "x": -1.48, "z": -0.69, "angle": -75 },
+  { "type": "styling-chair", "x": -1.48, "z": 0.68, "angle": -38 },
+  { "type": "dryer-stand", "x": -2.077, "z": -0.01 },
+  { "type": "mesh-trolley", "x": -1.008, "z": -1.395 },
+  { "type": "side-cabinet", "x": -0.355, "z": -1.332 },
+  { "type": "ottoman", "x": -0.296, "z": -0.692, "angle": 12 },
+  { "type": "wave-mirror", "x": 0.67, "z": -1.349, "angle": -6 },
+  { "type": "ring-light", "x": 1.262, "z": -1.24, "angle": -23 },
+  { "type": "treatment-bed", "x": 2.05, "z": -0.465 },
+  { "type": "stool", "x": 1.238, "z": -0.157 },
+  { "type": "glass-trolley", "x": 1.084, "z": 0.91, "angle": -12 },
+  { "type": "botanical-rug", "x": 2.24, "z": 0.898, "angle": 90 },
+  { "type": "plant", "x": -2.258, "z": 1.308, "scale": 1.93 }
+]
